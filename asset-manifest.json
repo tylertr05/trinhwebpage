@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/trinhwebpage/static/css/main.f855e6bc.css",
+    "main.js": "/trinhwebpage/static/js/main.440bda14.js",
+    "static/js/453.e7ee14ce.chunk.js": "/trinhwebpage/static/js/453.e7ee14ce.chunk.js",
+    "static/media/myimage.jpg": "/trinhwebpage/static/media/myimage.0cefa6004a4f109d90e6.jpg",
+    "index.html": "/trinhwebpage/index.html",
+    "main.f855e6bc.css.map": "/trinhwebpage/static/css/main.f855e6bc.css.map",
+    "main.440bda14.js.map": "/trinhwebpage/static/js/main.440bda14.js.map",
+    "453.e7ee14ce.chunk.js.map": "/trinhwebpage/static/js/453.e7ee14ce.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.440bda14.js"
+  ]
+}
